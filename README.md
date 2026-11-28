@@ -19,5 +19,5 @@ To directly support the funding of the project, feel free to purchase any item o
 If direct tips are more your style, here is my [Ko-Fi](https://ko-fi.com/w8sqb) and [PayPal](https://www.paypal.com/donate/?hosted_button_id=QAPC9CVFT2VQQ). For transparency: I will make an effort to use monetary tips for the project, but I can't guarantee it.
 
 ## Licenses
-All software written for this repo is to be licensed under [GPLv3](/LICENSE-GPLv3)  
-All hardware created for this project is licensed under [CERN OHL v2 - Strongly Reciprocal](/LICENSE-CERN-OHL-S)  
+All software written for this repo is to be licensed under [GPLv3](docs/LICENSE-GPLv3)  
+All hardware created for this project is licensed under [CERN OHL v2 - Strongly Reciprocal](docs/LICENSE-CERN-OHL-S)  
